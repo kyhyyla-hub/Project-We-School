@@ -1,0 +1,493 @@
+
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom right, #0b1a3a, #522c87);
+  color: #fff;
+}
+
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(5px);
+}
+
+header h1 {
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 10px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd369;
+}
+
+
+.hero {
+  background: url('./ivan-aleksic-PDRFeeDniCk-unsplash.jpg') center/cover no-repeat;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 50px;
+  border-radius: 12px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: #ffd369;
+  color: #222;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #000;
+}
+
+
+.cards {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 40px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  width: 280px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  border-radius: 10px;
+  object-fit: cover; 
+}
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.1);
+  margin-top: 30px;
+}
+
+.login-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80vh;
+  background: linear-gradient(to right, rgba(11,26,74,0.8), rgba(82,44,135,0.8)),
+              url('./kenny-eliason-1-aA2Fadydc-unsplash.jpg') center/cover no-repeat;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  color: #ddd;
+  margin-bottom: 6px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.input-group input::placeholder {
+  color: #ccc;
+}
+
+.login-box .btn {
+  width: 100%;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.text-small {
+  font-size: 14px;
+  margin-top: 15px;
+  color: #ccc;
+}
+
+.text-small a {
+  color: #ffd369;
+  text-decoration: none;
+}
+
+.text-small a:hover {
+  text-decoration: underline;
+}
+
+.register-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background: linear-gradient(to right, rgba(11,26,74,0.85), rgba(82,44,135,0.8)),
+              url('./joanna-kosinska-7ACuHoezUYk-unsplash.jpg') center/cover no-repeat;
+}
+
+.register-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 12px;
+  text-align: center;
+  width: 350px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.register-box h2 {
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.checkbox {
+  text-align: left;
+  font-size: 14px;
+  color: #ddd;
+  margin: 10px 0;
+}
+
+.checkbox input {
+  margin-right: 6px;
+}
+
+.about-section {
+  min-height: 90vh;
+  background: linear-gradient(to right, rgba(11,26,74,0.85), rgba(82,44,135,0.8)),
+              url('./kenny-eliason-1-aA2Fadydc-unsplash.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about-box {
+  max-width: 700px;
+  margin: 0 auto 40px;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.about-box h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.about-box p {
+  color: #ddd;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.vision-mission {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.vm-card {
+  width: 280px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.vm-card:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-6px);
+}
+
+.vm-card h3 {
+  margin-bottom: 10px;
+  color: #ffd369;
+}
+
+.vm-card p {
+  color: #ddd;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.vm-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  opacity: 0.9;
+  transition: 0.3s;
+}
+
+.vm-card:hover img {
+  opacity: 1;
+} 
+/* ===== Contact Page ===== */
+.contact-section {
+  min-height: 90vh;
+  background: linear-gradient(to right, rgba(11,26,74,0.85), rgba(82,44,135,0.8)),
+              url('./john-FlPc9_VocJ4-unsplash.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  max-width: 900px;
+}
+
+.contact-info {
+  flex: 1 1 300px;
+  color: #fff;
+}
+
+.contact-info h2 {
+  margin-bottom: 10px;
+}
+
+.contact-info ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+}
+
+.contact-info li {
+  margin-bottom: 10px;
+  color: #ddd;
+}
+
+.contact-form {
+  flex: 1 1 350px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form h3 {
+  margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #ccc;
+}
+
+.contact-form .btn {
+  width: fit-content;
+  align-self: center;
+  padding: 10px 20px;
+}
+.blog-section {
+  min-height: 90vh;
+  background: linear-gradient(to right, rgba(11,26,74,0.85), rgba(82,44,135,0.8)),
+              url('./photo-1521791136064-7986c2920216.jpeg') center/cover no-repeat;
+  padding: 50px 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.blog-header {
+  margin-bottom: 30px;
+}
+
+.blog-header h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.blog-header p {
+  color: #ddd;
+  font-size: 16px;
+}
+
+.blog-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.blog-card {
+  width: 300px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.blog-card:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-6px);
+}
+
+.blog-card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.blog-card h3 {
+  margin-bottom: 8px;
+}
+
+.blog-card p {
+  color: #ddd;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.booking-section {
+  min-height: 90vh;
+  background: linear-gradient(to right, rgba(11,26,74,0.85), rgba(82,44,135,0.8)),
+              url('./photo-1523580846011-d3a5bc25702b.jpeg') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+}
+
+.booking-box {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 12px;
+  width: 400px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  color: #fff;
+  text-align: center;
+}
+
+.booking-box h2 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.booking-box p {
+  color: #ddd;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.booking-box form {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.booking-box label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.booking-box input,
+.booking-box select,
+.booking-box textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.booking-box input::placeholder,
+.booking-box textarea::placeholder {
+  color: #ccc;
+}
+
+.booking-box .btn {
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+}
